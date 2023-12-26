@@ -209,6 +209,60 @@ graph TD
 ```
 Este diagrama ilustra a estrutura de um aplicativo web, mostrando a interação entre a interface do usuário, o controlador, os serviços, o banco de dados e as APIs externas. É uma representação simplificada e pode ser adaptada e expandida de acordo com as necessidades específicas do projeto.
 
+*Processo de Design de Interface e Experiência de Usuário (UI/UX)*
+
+Idealização
+- Com auxílio das informações coletadas nos items anteriores providas dos feedbacks dos usuários, pesquisa de mercado e dos encontros com os stackholders, é necessário definir com clareza os objetivos do software. O que você vai criar e qual o problema resolve? 
+
+Pesquisa
+- Para entender melhor o problema, é necessário efetuar uma série de processos de pesquisa. Neste ponto, é possível abordar diversos tipos de abordagem para alinhar suas expectativas.
+- Organize seus processos de criação usando uma timeline, documente de forma detalhada e mantenha organizadas as informações coletadas. Utilize de entrevistas com usuários, se possível, para um panorama mais completo do problema, mantenha se atento aos problemas e comportamentos dos usuários.
+- Disponha-se de ferramentas como Mapa de Empatia e Pontos de dor do usuário. Essas ferramentas unidas a um universo amostral significativo, permite ampliar a visão a partir da maneira como o usuário se comporta, chegando assim à um resultado mais satisfatório para o consumidor.
+- Para uma elucidação completa do público alvo, efetue pesquisas etnográficas que resultem em indicadores como idade, escolaridade, objetivos, dores, motivações e afinidade tecnológica, isso inclui quais são os aparelhos mais acessíveis ao público e sua afinidade com eles.
+- Com os dados coletados, defina uma linha lógica de pensamento usando a metodologia de Jornada de Usuário, gerando um passo a passo para executar as tarefas que o software se propõe a resolver.
+- Se possível, analise os concorrentes no seguimento para promover uma experiência que se adapte melhor ao seu público definido nos processos anteiores.
+- Utilize de pesquisas qualitativas e quantitantivas para entender o problema sob vários aspectos.
+
+Arquitetura da Informação
+- Para pensar na arquitetura da informação e ergodesign é necessário criar priorizar quais informações serão relevantes na perspectiva do usuário. A ideia é diminuir o esforço cognitivo no processo de tomada de descisão.
+- Utilize de Sitemaps para criar a vizualização do fluxo de dados, de usuários com diferentes permissões. Isso vai permitir entender o fluxo de ações de cada tipo de usuário no sistema, com permissionamentos e informações customizadas. Resumidamente, é uma forma de classificar que páginas e funcionalidades estarão dispostas a determinados níveis de usuário.
+- Use User Flow (fluxo de usuário) para dispor em forma de diagrama o processo de cada funcionalidade, isso permite encontrar problemas lógicos e corrigi-los o mais cedo possível. Outra função do fluxo de usuário é apresentar aos desenvolvedores e stackholders como deve ser o caminho percorrido pelo usuário dentro da interface.
+
+Wireframe
+- Wireframes são esboços e representações gráficas de como a solução deve se parecer, podendo ser feito a mão, em papel, ou de forma digital.
+- Devem ser feitas de forma simples, sendo uma maneira rápida de validar e testar as funcionalidades propostas nos processos anteriores.
+- Não tenha apego por wireframes, faça e refaça quantas vezes for necessário para encontrar o meio mais viável para a solução.
+- Wireframes podem ser de baixa, média, ou alta fidelidade. Wireframes de baixa fidelidade representam estruturas simples, como linhas e blocos, geralmente em preto e branco. Enquanto isso, wireframes de média fidelidade, possuem detalhes a mais, algumas cores e funcionalidades melhor definidas que podem ser incluídas no projeto final. Por fim, um wireframe de alta fidelidade é um trabalho que passou por uma maior renderização, tendo cores, tipografia e funcionalidades bem definidas e detalhadas. Um wireframe de alta fidelidade é o mais próximo de como se parecerá a aplicação real.
+- Leve sempre em consideração acessibilidade e boas práticas, respeitando as eurísticas e mantendo o projeto saudável tanto para o projetista como para o usuário.
+- Ferramentas como Figma, Whimsical, Marvel, Adobe XD podem auxiliar no processo de construção de wireframe.
+
+Prototipação
+- No processo de prototipação, wireframes de alta fidelidade se tornam demonstrações interativas que simula o uso real da aplicação, como deve parecer e como deve se comportar. O objetivo desse passo é que o designer possa conduzir testes mais próximos a realidade com o usuário, além de dar a perspectiva completa do funcionamento pro time de desenvolvimento.
+- Ferramentas como InVision e Figma podem ser usadas para esse passo.
+
+Teste
+- Antes de começar o desenvolvimento, é importante por em prática Testes de Usabilidade. Testes de Usabilidade são maneiras de identificar como o usuário se comporta com a aplicação, é um passo importante para identificar problemas e propor melhorias. Observe e peça feedbacks aos usuários, utilize de reuniões, formulários e testes assistidos.
+- Caso os testes apontem problemas, volte para o passo de wireframe na feature com problema em específico, e teste novamente para garantir que o problema foi solucionado.
+- Ferramentas de teste como Google Forms, Miro e InVision são adequadas para esse processo.
+
+Entrega e Iteração
+- Uma vez revisado todo o processo, documente e alinhe as expectativas com o time de desenvolvimento, seja ativo e esteja disponível para responder as dúvidas.
+- Design é um processo cíclico e de melhoria contínua, então novos problemas e funcionalidades surgirão para ser corrigidas e implementadas.
+
+```mermaid
+graph TD
+    B[Início]
+    B --> C[Idealização]
+    C --> D[Pesquisa]
+    D --> E[Arquitetura da Informação]
+    E --> F[Wireframe]
+    F --> G[Prototipação]
+    G --> H[Testes]
+    H --> I[Entrega]
+    I --> J[Iteração]
+    J --> K[Recomeça o ciclo]
+```
+
 ### 5. Desenvolvimento e Codificação
 Onde a codificação do software acontece. Aplicamos a metodologia TDD para garantir que o código seja robusto e testável desde o início.
 
