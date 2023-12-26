@@ -162,39 +162,39 @@ Vamos detalhar cada parte deste processo:
 
 *Processo de Design de Arquitetura de Software*
 
-- Compreensão dos Requisitos: 
+Compreensão dos Requisitos: 
 * O que fazer: Analisar e entender o que o sistema precisa fazer e quais são as limitações (como orçamento e tempo).
 * Por que é importante: Isso ajuda a garantir que a arquitetura atenda às necessidades do projeto e se encaixe nas condições existentes.
 
-- Definição de Objetivos e Restrições Arquiteturais: 
+Definição de Objetivos e Restrições Arquiteturais: 
 * O que fazer: Definir o que se espera alcançar com a arquitetura e considerar limitações técnicas como escalabilidade e segurança.
 * Por que é importante: Garante que a arquitetura seja eficaz e viável, atendendo às expectativas do negócio e dos usuários.
 
-- Seleção de Estilo e Padrões Arquiteturais: 
+Seleção de Estilo e Padrões Arquiteturais: 
 * O que fazer: Escolher um modelo de organização para o software, como microserviços ou MVC (Model-View-Controller).
 * Por que é importante: Facilita o desenvolvimento, manutenção e expansão futura do sistema.
 
-- Modelagem de Componentes: 
+Modelagem de Componentes: 
 * O que fazer: Identificar e definir as diferentes partes do sistema e como elas interagem.
 * Por que é importante: Ajuda a organizar o desenvolvimento e garante que todas as partes do sistema funcionem juntas de forma harmoniosa.
 
-- Análise e Validação: 
+Análise e Validação: 
 * O que fazer: Verificar se a arquitetura proposta atende aos requisitos e identificar possíveis problemas.
 * Por que é importante: Previne erros e problemas no futuro, garantindo que o sistema seja construído corretamente desde o início.
 
-- Documentação da Arquitetura: 
+Documentação da Arquitetura: 
 * O que fazer: Documentar detalhadamente a arquitetura, incluindo desenhos e justificativas.
 * Por que é importante: Facilita a comunicação dentro da equipe e serve como um guia durante o desenvolvimento.
 
-- Revisão e Feedback: 
+Revisão e Feedback: 
 * O que fazer: Compartilhar a arquitetura com outros membros da equipe para obter opiniões e sugestões.
 * Por que é importante: Permite aprimorar a arquitetura com base em diferentes perspectivas e conhecimentos.
 
-- Prototipagem (Opcional): 
+Prototipagem (Opcional): 
 * O que fazer: Criar um modelo simplificado do sistema para testar aspectos da arquitetura.
 * Por que é importante: Auxilia na identificação e resolução de problemas antes que o desenvolvimento completo comece.
 
-- Iteração e Melhoria: 
+Iteração e Melhoria: 
 * O que fazer: Continuar refinando e ajustando a arquitetura ao longo do desenvolvimento.
 * Por que é importante: Assegura que a arquitetura permaneça relevante e eficaz, mesmo com mudanças no projeto.
 
