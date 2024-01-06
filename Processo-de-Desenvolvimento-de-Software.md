@@ -298,6 +298,7 @@ Crie a representação do sistema: A representação gráfica do sistema facilit
 Identifique ameaças: Reconhecer potenciais ameaças à segurança do sistema é fundamental para o desenvolvimento de medidas de proteções eficazes
 - Aplique modelos de ameaças como STRIDE para identificar tipos diferentes de ameaças
 - Analise os riscos externos e internos considerando ameaças internas tambem como erros de software
+- Utilize de ferramentas para design de ameaças, há varias no mercado que são pagas e também free como a OWASP Threat Dragon (https://owasp.org/www-project-threat-dragon/)
 
 Priorize as ameaças: Avalie e classifique cada ameaça encontrada de acordo com a severidade e a probabildiade, assim a equipe de desenvolvimento pode se concentrar nas ameaças mais criticas, otimizando o uso de recursos
 - Avalie o impacto determinando o potencial dano de cada ameaça.
