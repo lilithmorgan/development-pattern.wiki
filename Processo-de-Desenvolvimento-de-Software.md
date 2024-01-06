@@ -263,6 +263,54 @@ graph TD
     J --> K[Recomeça o ciclo]
 ```
 
+*Processo de Modelagem de Ameaças*
+
+A modelagem de ameaça é uma metodologia proativa e sistemática usada para identificar, avaliar e priorizar potenciais ameaças à segurança em sistemas de informação. Esse processo envolve o entendimento detalhado do sistema ou aplicação, incluindo sua arquitetura, funcionalidades, fluxo de dados e interações com outros sistemas ou usuários.
+
+Durante a modelagem de ameaça, são identificados diferentes tipos de ameaças potenciais, como acesso não autorizado, exposição de dados, interrupção do serviço, entre outros. Essas ameaças são então avaliadas com base no seu impacto potencial e na probabilidade de ocorrência, o que permite priorizar as ações de mitigação.
+
+O principal objetivo da modelagem de ameaça é antecipar e mitigar riscos antes que eles se concretizem, integrando a segurança no design e no desenvolvimento do sistema. Isso é alcançado por meio da criação de medidas de proteção, como políticas de segurança, controles técnicos e práticas de desenvolvimento seguro.
+
+Em suma, a modelagem de ameaça é uma parte crítica do desenvolvimento seguro e da gestão de riscos em TI, permitindo que as organizações abordem proativamente as vulnerabilidades e fortaleçam a segurança de seus sistemas e aplicações.
+
+Para fazer a modelagem de ameaça, siga os seguintes passos:
+
+```mermaid
+graph TD;
+    A[1. Entender o Sistema] -->|Análise e Compreensão| B[2. Criar Representações do Aplicativo];
+    B -->|Diagramação e Visualização| C[3. Identificar Ameaças];
+    C -->|Uso de Modelos e Análise| D[4. Priorizar Ameaças];
+    D -->|Avaliação de Impacto e Probabilidade| E[5. Desenvolver e Implementar Mitigações];
+    E -->|Criação e Aplicação de Estratégias| F[6. Revisar e Ajustar];
+    F -->|Revisão Periódica e Ajustes| G[Retorno ao Início];
+    G --> A;
+```
+
+Entenda o que está sendo desenvolvido: Ter uma visão clara do sistema ajuda a identificar áreas potencialmente vulneráveis a ameaças
+- Faça uma análise funcional para compreender bem as funçoes do sistema
+- Identifique os componentes críticos, como servidores, banco de dados e interfaces com usuários
+- Entenda o fluxo de dados, como toda informação se movimenta dentro do sistema.
+
+Crie a representação do sistema: A representação gráfica do sistema facilita a identificação de pontos onde as ameaças podem ocorrer e ajuda a comunicar o design do sistema a outros
+- Desenvolva diagramas de arquitetura, fluxogramas e esquemas de banco de dados
+- Represente as interfaces ilustrando como o sistema interage com outros sistemas, redes ou usuários.
+
+Identifique ameaças: Reconhecer potenciais ameaças à segurança do sistema é fundamental para o desenvolvimento de medidas de proteções eficazes
+- Aplique modelos de ameaças como STRIDE para identificar tipos diferentes de ameaças
+- Analise os riscos externos e internos considerando ameaças internas tambem como erros de software
+
+Priorize as ameaças: Avalie e classifique cada ameaça encontrada de acordo com a severidade e a probabildiade, assim a equipe de desenvolvimento pode se concentrar nas ameaças mais criticas, otimizando o uso de recursos
+- Avalie o impacto determinando o potencial dano de cada ameaça.
+- Avalie a probabilidade estimando quão provável é que cada ameaça ocorra.
+
+Desenvolver e implementar mitigações: Crie e aplique estratégias para reduzir ou eliminar as ameaças identificadas para reduzir a exposição do sistema a riscos identificados, fortalecendo sua segurança.
+- Desenvolva as soluções projetando soluções técnicas, como criptografia, autenticação e backups.
+- Implemente controles aplicando medidas de segurança como firewalls, patches e políticas de acesso.
+
+Revise e Reajuste: Desta forma você assegura que a modelagem de ameaça permaneça relevante e eficaz ao longo do tempo mantendo a segurança do sistema atualizada e eficiente frente às ameaças dinâmicas e em evolução.
+- Revise periodicamente a modelagem de ameaça para novas vulnerabilidades ou mudanças no sistema.
+- Ajuste continuamente modificando a abordagem de segurança conforme necessário para abordar novas ameaças ou mudanças tecnológicas.
+
 ### 5. Desenvolvimento e Codificação
 Onde a codificação do software acontece. Aplicamos a metodologia TDD para garantir que o código seja robusto e testável desde o início.
 
